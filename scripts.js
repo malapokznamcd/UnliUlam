@@ -198,4 +198,4 @@ document.addEventListener('DOMContentLoaded', () => {
             searchResults.classList.remove('active');
         }
     });
-
+})
